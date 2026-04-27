@@ -1,0 +1,162 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/AcademySoftwareFoundation/Imath"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "imath",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "imath"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.1.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "776d5ea4f3e152d6eb2476d621971dc72ed6dd36205d2147f21c38f69292ca62"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "598110753ce77f2773283a6f78e6bf28ff4876e7f9835f5fe5334bd8dc2f1333"
+        }
+      ],
+      "purl": "pkg:rpm/imath@3.1.12-1",
+      "type": "library",
+      "version": "3.1.12-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a1bc258f3149b5729c2f4f8ffd337c0e57f09096e4ba9784329f40c4a9035da"
+        }
+      ],
+      "name": "Imath-3.1.12.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/AcademySoftwareFoundation/Imath/archive/v3.1.12/Imath-3.1.12.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Imath-3.1.12.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73c923409b69fee71e04ce5954323fc14b6cb54a0927376029058ee7d8f7bd25"
+        }
+      ],
+      "name": "imath-python-test.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "imath-python-test.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "imath-python-test.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "Imath",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "imath"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "imath"
+        }
+      ],
+      "purl": "pkg:pypi/Imath@3.1.12",
+      "type": "library",
+      "version": "3.1.12"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/AcademySoftwareFoundation/Imath"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "imath",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "imath"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.1.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "776d5ea4f3e152d6eb2476d621971dc72ed6dd36205d2147f21c38f69292ca62"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "598110753ce77f2773283a6f78e6bf28ff4876e7f9835f5fe5334bd8dc2f1333"
+        }
+      ],
+      "purl": "pkg:rpm/imath@3.1.12-1",
+      "type": "library",
+      "version": "3.1.12-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

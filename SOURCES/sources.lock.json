@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "Imath-3.1.12.tar.gz",
+      "gost12": "9100fde2a4b4af4499255a2c8d2fdb2af979245c7123a81049bacf6371b2c723",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Imath-3.1.12.tar.gz",
+      "remote_url": "https://github.com/AcademySoftwareFoundation/Imath/archive/v3.1.12/Imath-3.1.12.tar.gz",
+      "sha256": "8a1bc258f3149b5729c2f4f8ffd337c0e57f09096e4ba9784329f40c4a9035da",
+      "size": 604232,
+      "token": "https://github.com/AcademySoftwareFoundation/Imath/archive/v3.1.12/Imath-3.1.12.tar.gz",
+      "wanted": "Imath-3.1.12.tar.gz"
+    },
+    {
+      "dst_name": "imath-python-test.patch",
+      "gost12": "ce69b9369ab81802e4337bc5b3d3252d924b42eb939b762f28b69bca965cb064",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "imath-python-test.patch",
+      "remote_url": null,
+      "sha256": "73c923409b69fee71e04ce5954323fc14b6cb54a0927376029058ee7d8f7bd25",
+      "size": 507,
+      "token": "imath-python-test.patch",
+      "wanted": "imath-python-test.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "imath",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.1.12-1",
+    "name": "imath",
+    "release": "1",
+    "version": "3.1.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "imath.spec",
+    "gost12": "a05dd9e2fed09be3ffc404dd489ed134622683bb5936f0aced99b4b992af3049",
+    "preprocessed_sha256": "7e754b0178f0cf281afcc925cc9823f53efba6bf63847b73290f943322f1f5ba",
+    "sha256": "776d5ea4f3e152d6eb2476d621971dc72ed6dd36205d2147f21c38f69292ca62"
+  }
+}

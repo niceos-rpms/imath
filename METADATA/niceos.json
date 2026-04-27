@@ -1,0 +1,125 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:academysoftwarefoundation:imath:*:*:*:*:*:*:*:*",
+      "reason": "github AcademySoftwareFoundation/Imath"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:imath:imath:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "boost-devel",
+      "cmake",
+      "doxygen",
+      "gcc",
+      "gcc-c++",
+      "python3-breathe",
+      "python3-devel",
+      "python3-sphinx"
+    ],
+    "Requires": [
+      "imath(x86-64) = 3.1.12-1",
+      "python3-imath(x86-64) = 3.1.12-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/Imath@3.1.12",
+    "purl_rpm": "pkg:rpm/imath@3.1.12-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "Imath",
+      "version": "3.1.12"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "598110753ce77f2773283a6f78e6bf28ff4876e7f9835f5fe5334bd8dc2f1333",
+  "metadata_format": 2,
+  "package_dir": "imath",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/imath.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Imath-3.1.12.tar.gz",
+        "gost12": "9100fde2a4b4af4499255a2c8d2fdb2af979245c7123a81049bacf6371b2c723",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Imath-3.1.12.tar.gz",
+        "remote_url": "https://github.com/AcademySoftwareFoundation/Imath/archive/v3.1.12/Imath-3.1.12.tar.gz",
+        "sha256": "8a1bc258f3149b5729c2f4f8ffd337c0e57f09096e4ba9784329f40c4a9035da",
+        "size": 604232,
+        "token": "https://github.com/AcademySoftwareFoundation/Imath/archive/v3.1.12/Imath-3.1.12.tar.gz",
+        "wanted": "Imath-3.1.12.tar.gz"
+      },
+      {
+        "dst_name": "imath-python-test.patch",
+        "gost12": "ce69b9369ab81802e4337bc5b3d3252d924b42eb939b762f28b69bca965cb064",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "imath-python-test.patch",
+        "remote_url": null,
+        "sha256": "73c923409b69fee71e04ce5954323fc14b6cb54a0927376029058ee7d8f7bd25",
+        "size": 507,
+        "token": "imath-python-test.patch",
+        "wanted": "imath-python-test.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.1.12-1",
+    "gost12": "a05dd9e2fed09be3ffc404dd489ed134622683bb5936f0aced99b4b992af3049",
+    "license": "BSD-3-Clause",
+    "name_tag": "imath",
+    "preprocessed_sha256": "7e754b0178f0cf281afcc925cc9823f53efba6bf63847b73290f943322f1f5ba",
+    "release": "1",
+    "sha256": "776d5ea4f3e152d6eb2476d621971dc72ed6dd36205d2147f21c38f69292ca62",
+    "summary": "C++ math library for graphics",
+    "url": "https://github.com/AcademySoftwareFoundation/Imath",
+    "version": "3.1.12"
+  },
+  "upstream_hints": {
+    "github": [
+      "AcademySoftwareFoundation/Imath"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
